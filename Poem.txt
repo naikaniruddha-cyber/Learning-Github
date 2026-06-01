@@ -1,0 +1,3 @@
+In January 2018 at the Consumer Electronics Show, the first Assistant-powered "smart displays" were released.[33] Smart displays were shown at the event from Lenovo, Sony, JBL and LG.[34] These devices have support for Google Duo video calls, YouTube videos, GMaps directions, a GCalendar agenda, viewing of smart camera footage, in addition to services which work with Google Home devices.[6]
+
+These devices are based on Android Things and Google-developed software. Google unveiled its own smart display, Google Nest Hub in October 2018, and later Google Nest Hub Max, which utilizes a different system platform.
